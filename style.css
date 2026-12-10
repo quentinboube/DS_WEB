@@ -50,6 +50,12 @@ body{
         img{
           max-width: 220px;
           height: auto;
+          opacity: 0.5;
+        }
+
+        img:hover{
+          opacity: 1;
+          border: 2px solid #fefefe;
         }
 
         figcaption{
