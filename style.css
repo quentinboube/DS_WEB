@@ -56,12 +56,20 @@ body{
         img:hover{
           opacity: 1;
           border: 2px solid #fefefe;
+          transition :scale(25%);
+          transition-duration: 2s;
         }
 
         figcaption{
           background-color: #fefefe;
           color: #000000;
           margin: auto;
+        }
+
+        figcaption:hover{
+          transition-duration: 3000ms;
+          background-color: #000000;
+          color: #fefefe;
         }
       }
     }
