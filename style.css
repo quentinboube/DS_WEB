@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+
+body{
+    background-color: #000000;
+    color: #fefefe;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    text-align: center;
+    align-items: center;
+
+    h1, h2{
+        font-family: 'Roboto Condensed', sans-serif;
+    }
+
+    header{
+        background-color: #fefefe;
+        color: #a9994e;
+        .figure{
+          margin: auto;
+          padding: 5px;
+          max-width: 220px;
+        }
+    }
+}
