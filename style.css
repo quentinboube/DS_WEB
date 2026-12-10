@@ -30,16 +30,17 @@ body{
     flex-wrap: wrap;
     justify-content: center;
     max-width: 720px;
-    margin-right: auto;
-    margin-left: auto;
-    margin-top: 15px;
-    margin-bottom: 0px;
+    margin: auto;
 
     .affiche{
       flex: 0 0 33.33%;
       box-sizing: border-box;
       display: flex;
       justify-content: center;
+      margin-right: auto;
+      margin-left: auto;
+      margin-top: 15px;
+      margin-bottom: 0px;
 
       figure{
         margin: auto;
@@ -62,3 +63,32 @@ body{
 }
 
 
+
+@media (max-width: 768px) {
+  body #affiches{
+    max-width: 480px;
+    
+    .affiche{
+      flex: 0 0 50%;
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  #catégories {
+    max-width: 360px;
+    margin: auto;
+
+    .realisateur, .film_etranger, .actrice, .acteur {
+      margin: auto;
+    }
+  }
+
+  #affiches {
+    max-width: 720px;
+   
+    .affiche {
+      flex: 0 0 100%;
+    }
+  }
+}
